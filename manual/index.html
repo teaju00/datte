@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>사용 설명서 — 다 때가 있다</title>
+<!-- 선생님용 사용 설명서. 고치는 곳은 이 파일, 캡처는 img/(tools/manual-shots.js가 만든다).
+     나눠 줄 파일(그림을 안에 넣은 한 파일)은 node tools/build-manual.js → docs/manual/dist/ -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
@@ -208,6 +210,7 @@
     <div class="toc-group" data-toc="new">
       <b>바뀐 것</b>
       <ol>
+        <li><a href="#v1-5-1">v1.5.1 · 11월 30일</a></li>
         <li><a href="#v1-5-0">v1.5.0 · 11월 17일</a></li>
         <li><a href="#v1-3-0">v1.3.0 · 11월 6일</a></li>
         <li><a href="#v1-2-1">v1.2.1 · 10월 29일</a></li>
@@ -558,6 +561,12 @@
     <!-- 바뀐 것(11/06) — 버전마다 절 하나, 새 버전은 맨 위에 쌓는다(id="v주-부-수", 제목 「v1.3.0」 + 배포한 날).
          선생님이 알아챌 변화만 적고 관리자용·내부 변화는 뺀다. 차례(toc-group new)에도 같은 줄을 맨 위에 더한다 -->
     <div class="tab" id="tab-new" role="tabpanel" aria-labelledby="tb-new" data-tab="new">
+    <section id="v1-5-1">
+      <h2>v1.5.1 <small class="sub">2026년 11월 30일</small></h2>
+      <h3>일정을 누가 입력했는지 보기</h3>
+      <p>달력에서 일정을 누르면 자세히에 <b>입력</b> 줄이 생겨 입력한 선생님 이름이 나옵니다. 잘못된 일정이 있으면 그 선생님과 바로 이야기할 수 있습니다. 내가 넣은 일정은 이름 뒤에 「(이 기기)」가 붙습니다. 업무 마감은 원래처럼 <b>등록</b> 줄에 올린 사람이 나옵니다.</p>
+    </section>
+
     <section id="v1-5-0">
       <h2>v1.5.0 <small class="sub">2026년 11월 17일</small></h2>
       <h3>일정 반복 — 매주·격주</h3>
