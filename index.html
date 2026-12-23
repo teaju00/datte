@@ -13,7 +13,9 @@
 <style>
   /* 앱(구글 앱스 스크립트 웹앱)을 화면 가득 띄우기만 한다.
      구글 계정이 여럿 로그인된 브라우저에서 앱 주소를 바로 열면 「현재 파일을 열 수 없습니다」가 나와서
-     이 페이지 안에 넣어 연다. 앱 쪽은 setXFrameOptionsMode(ALLOWALL)로 이것을 허락한다. */
+     이 페이지 안에 넣어 연다. 앱 쪽은 setXFrameOptionsMode(ALLOWALL)로 이것을 허락한다.
+     넣어 열어도 브라우저가 구글 쿠키를 보내면 /macros/u/1/s/…로 넘어가 같은 오류가 난다(12/23).
+     그래서 앱 주소는 넘어가지 않는 학교 도메인 형식(/a/macros/cberi.go.kr/s/…)으로 쓴다. */
   html, body { margin: 0; height: 100%; background: #f4f7f5; }
   iframe { display: block; width: 100%; height: 100%; height: 100dvh; border: 0; }
   @media (prefers-color-scheme: dark) { html, body { background: #18201c; } }
@@ -21,7 +23,7 @@
 </head>
 <body>
 <iframe id="app" title="다 때가 있다" allow="clipboard-write"
-  src="https://script.google.com/macros/s/AKfycbxRb_Ifq2XP2AZRFcZ_mWlEkuWrsUFz9DvwzCbm6SOai2hApDQC03Kco1UJMLPhBV3psg/exec"></iframe>
+  src="https://script.google.com/a/macros/cberi.go.kr/s/AKfycbxRb_Ifq2XP2AZRFcZ_mWlEkuWrsUFz9DvwzCbm6SOai2hApDQC03Kco1UJMLPhBV3psg/exec"></iframe>
 <script>
   // 이 페이지 주소에 붙은 값(?dept=2학년부 등)을 앱 주소로 넘긴다 — 부서 바로가기 주소도 이 페이지로 쓸 수 있다
   (function () {
